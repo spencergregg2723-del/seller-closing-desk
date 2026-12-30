@@ -415,6 +415,360 @@ main{flex:1}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
 @media print{.topnav,.save,.street,.get,.return,.jump{display:none}.pdf,.shelf,.tool{break-inside:avoid}.person{padding-block:18px}.intro .face{width:115px}.agenda,.guides,.toolbox{padding-block:16px}.shelves{grid-template-columns:1fr 1fr}.foot-inner,.foot-inner a,.foot-inner p,.foot-inner address,.act,.act.secondary{color:#113654;background:white}footer{background:white}.toolgrid{grid-template-columns:repeat(2,1fr)}}
 
+/* First American Title, Citrus Heights | Officer pages */
+:root{
+ --ink:#102f49;--blue:#124d76;--link:#07577e;--sub:#405969;--line:#d7e2e6;--paper:#fff;
+ --navy:#102f49;--warm:#fdfbf6;--mist:#f3f7f8;--brass:#ffd399;
+}
+@media screen{
+body{background:white}
+h1{color:var(--ink);letter-spacing:-.045em}
+.bar .wrap{max-width:1200px}
+.bar .brand{max-width:100%}
+.bar{border-bottom:1px solid #102f4914}
+.bar .save,.person .act,.read-directory{border-radius:9px;min-height:46px;font-weight:680}
+.bar .save{background:var(--navy)}
+.bar .save:hover{background:var(--link)}
+.mainmenu a{transition:color .18s ease}
+.mainmenu a:hover{color:var(--link);text-decoration:none}
+.mainmenu a[aria-current]:after{height:3px;background:#bd4f3b;bottom:1px}
+.mainmenu a:not([aria-current]):hover{text-decoration:underline;text-underline-offset:7px}
+:focus-visible{outline-offset:4px}
+:is(.save,.act,.get,.read-directory,.links a,.door-link svg,.tool){transition:color .18s ease,background-color .18s ease,box-shadow .18s ease,transform .18s ease}
+.intro{
+ background:linear-gradient(103deg,var(--warm) 3%,#f8faf7 36%,#e7f3fa 77%,#dcedf6);
+ border:0;border-bottom:1px solid #173c521a
+}
+.person{display:grid;grid-template-columns:53% 47%;gap:0;padding-block:clamp(44px,4vw,64px)}
+.intro-copy{grid-area:1/1}
+.neighborhood{grid-area:1/2;align-self:center;padding-left:10%;position:relative;pointer-events:none}
+.intro .face{position:relative;width:clamp(215px,21vw,283px);border:7px solid white;
+ box-shadow:0 0 0 1px #183f5721,0 16px 34px -16px #07325066}
+.street{width:min(54%,834px);right:0;bottom:0;display:block;opacity:1;mask-image:linear-gradient(90deg,transparent 0%,black 45%)}
+.intro .season{font-size:12px;color:#365a6a;letter-spacing:2px}
+.intro h1{font-size:clamp(54px,5.6vw,80px);line-height:1.05;margin:12px 0 8px}
+.role{font-size:clamp(20px,1.6vw,23px);font-weight:630;color:#195373}
+.bio{max-width:505px;font-size:clamp(17px,1.41vw,18.5px);line-height:1.54;margin:16px 0 24px;color:#344e5f}
+.actions{gap:12px}
+.actions .act{background:var(--navy);padding-inline:20px}
+.actions .secondary{color:var(--ink);background:#ffffffc9;box-shadow:0 0 0 1px #a6bdc9 inset}
+.actions .act:hover{background:var(--link);color:#fff;box-shadow:none}
+.doors{gap:0;padding-block:clamp(36px,3.8vw,60px);grid-template-columns:repeat(3,1fr)}
+.doors .door{background:none;border:none;border-radius:0;box-shadow:none;gap:16px;padding:0 clamp(22px,3.2vw,52px)}
+.doors .door:first-child{padding-left:0}
+.doors .door:last-child{padding-right:0}
+.doors .door+.door{border-left:1px solid var(--line)}
+.doors .door .tile-art{background:none;width:110px;height:auto;margin-left:-4px;border-radius:0}
+.doors .tile-art svg{width:100%;height:auto}
+.doors .door h2{font-size:clamp(22px,2.1vw,29px);font-weight:685;letter-spacing:-.032em}
+.doors .door p{font-size:16.5px;line-height:1.5;margin:10px 0 20px;max-width:37ch}
+.door-link{gap:10px;font-weight:690;color:var(--link)}
+.door:hover .door-link svg,.door:focus-visible .door-link svg{transform:translateX(5px)}
+.door:hover .door-link{text-decoration:underline;text-underline-offset:5px}
+@media(min-width:711px){.doors{grid-template-columns:1fr 1.1fr 1fr}}
+@media(min-width:1550px){
+ .street{right:calc((100% - 1550px)/2);mask-image:linear-gradient(90deg,transparent 2%,#000 45%,#000 84%,transparent)}
+}
+@media(max-width:1050px){
+ .person{grid-template-columns:56% 44%;padding-block:40px}
+ .street{width:47%}
+ .actions{gap:8px}.actions .act{padding-inline:13px}
+ .intro .face{width:22vw}
+ .bio{max-width:96%}
+ .doors .door{padding-inline:24px}
+ .doors .door p{font-size:16px}
+}
+@media(max-width:900px){
+ .person{width:92%;max-width:none;grid-template-columns:58% 42%}
+ .neighborhood{padding:0 0 8% 10%}
+ .intro .face{width:23vw;border-width:5px}
+ .intro h1{font-size:clamp(43px,6vw,54px)}
+ .role{font-size:18px}
+ .bio{font-size:16.5px;margin:12px 0 20px}
+ .actions .act{font-size:14px;padding-inline:10px}
+ .doors .door{padding-inline:18px}
+ .doors .door p{font-size:15.5px}
+ .doors .door .tile-art{width:94px}
+ .doors .door h2{font-size:21px}
+}
+@media(max-width:760px){
+ .bar .save{min-height:42px}
+ .bar .mainmenu a{min-height:44px;display:grid;place-items:center}
+ .bar .mainmenu a[aria-current]:after{bottom:0}
+}
+@media(max-width:710px){
+ .intro{background:linear-gradient(177deg,#deeff8,#eff7fa 40%,var(--warm) 84%)}
+ .person{width:90%;display:flex;flex-direction:column;align-items:stretch;padding:0 0 28px;gap:0}
+ .neighborhood{width:100%;padding:20px 0 16px;display:flex;align-items:center;height:clamp(158px,37vw,218px)}
+ .intro .face{width:clamp(122px,31vw,178px);min-width:0;border-width:4px}
+ .street{display:block;top:0;bottom:auto;width:min(94%,580px);height:clamp(158px,37vw,218px);right:0;display:flex;align-items:end;
+ mask-image:linear-gradient(90deg,transparent 4%,#000 46%),linear-gradient(0deg,transparent 0%,#000 8%);mask-composite:intersect}
+ .intro .season{font-size:11px;margin-top:10px;letter-spacing:1.6px}
+ .intro h1{font-size:clamp(39px,10.8vw,56px);margin:8px 0 5px}
+ .bio{max-width:none;font-size:16.5px;line-height:1.48;margin:12px 0 18px}
+ .actions .act{padding:10px 9px;font-size:14.5px;gap:6px;min-height:46px}
+ .doors{padding-block:4px;grid-template-columns:1fr}
+ .doors .door{display:grid;grid-template-columns:100px minmax(0,1fr);align-items:start;gap:18px;padding:24px 0}
+ .doors .door+.door{border-left:0;border-top:1px solid var(--line)}
+ .doors .door .tile-art{width:100%;margin-left:0}
+ .doors .door>div{display:flex;gap:0}
+ .doors .door p{margin:6px 0 12px;max-width:none}
+ .doors .door-link{font-size:15px;min-height:26px}
+}
+@media(max-width:520px){
+ .doors .door{grid-template-columns:78px minmax(0,1fr);gap:14px;align-items:start}
+ .doors .door h2{font-size:21px}
+ .doors .door p{line-height:1.44;margin-bottom:10px}
+}
+@media(max-width:409px){
+ .actions .act{font-size:14px;padding-inline:7px}
+ .bar .mainmenu a{font-size:13.5px}
+}
+@media(max-width:389px){
+ .bar .mainmenu{display:grid;grid-template-columns:1fr 1fr;column-gap:14px}
+ .bar .mainmenu a{font-size:15px;padding-block:7px}
+ .bar .save{padding-inline:8px}
+ .doors .door{grid-template-columns:64px minmax(0,1fr);gap:12px}
+ .doors .door h2{font-size:20px}
+ .actions,.actions .act{gap:5px}
+ .actions .act{font-size:13.5px;padding-inline:6px}
+}
+@media(max-width:359px){
+ .actions{flex-direction:column;align-items:stretch;gap:8px}
+ .bar .brand{width:46vw}
+ .bar .save{font-size:12.5px}
+}
+/* Shared subpage masthead and officer signature */
+.page-banner{background:var(--navy);color:white;border:0}
+.band{padding-block:36px;align-items:center}
+.band .season{color:#c5dce9;letter-spacing:2.1px;font-size:12px;margin-bottom:10px}
+.band .season:before{background:var(--brass);height:2px}
+.band h1{color:white;font-size:clamp(44px,4.2vw,60px);line-height:1.07}
+.band .mini{color:white;padding-left:clamp(20px,3vw,40px);border-left:1px solid #ffffff42}
+.band .mini .face{width:76px;height:76px;box-shadow:none}
+.band .mini b{font-size:21px}
+.band .mini small{color:#d3e4ee;font-weight:480;max-width:188px;line-height:1.35;text-wrap:balance}
+.band .meta,.band .market-info{color:#e3f1f9;font-size:16px;font-weight:520;gap:16px;margin:16px 0 0}
+.band .meta svg,.band .market-info svg{color:#c4ddeb}
+.band .meta span+span{border-color:#ffffff4f;padding-left:16px}
+.band .market-info span,.report-jump,.band .resource-menu a{display:inline-flex;align-items:center;gap:8px}
+.band .resource-menu{gap:4px 22px;margin-top:15px}
+.band .resource-menu a,.band .report-jump{color:#fff;font-size:15px;font-weight:620;min-height:38px;text-decoration:none}
+.band .resource-menu svg{color:#bcd8e7}
+.band .report-jump{border-left:1px solid #ffffff42;padding-left:18px}
+.band .report-jump:hover,.band .resource-menu a:hover{text-decoration:underline;text-underline-offset:5px}
+.band a:focus-visible{outline-color:var(--brass)}
+footer,.hosts,footer .hosts{background:var(--mist)}
+footer .hosts{border-top:1px solid var(--line)}
+.hosts .wrap{padding-block:40px 30px}
+.hosts h2{font:normal 34px/1.15 Georgia,serif;letter-spacing:-.035em;margin-bottom:32px}
+.awards img{border-radius:4px}
+.office-strip{background:var(--navy)}
+.foot-inner>div:first-child .footlink,.foot-inner>div:first-child strong{font-size:21px;letter-spacing:-.4px}
+.foot-inner address,.foot-inner p{color:#d6e6ee}
+@media(max-width:1060px){
+ .band .resource-menu{gap:4px 16px}
+ .band .mini .face{width:62px;height:62px}
+ .band .mini{padding-left:18px;gap:12px}
+ .band .mini small{font-size:14px;max-width:155px}
+ .band .mini b{font-size:19px}
+}
+@media(min-width:711px) and (max-width:965px){
+ .band .resource-menu{display:flex;max-width:400px;gap:0 18px}
+ .band .market-info{display:grid;gap:0;font-size:15px}
+ .band .report-jump{border:0;padding:0;justify-self:start}
+ .band h1{font-size:39px}
+ .band .mini{padding-left:14px;gap:10px}
+ .band .mini .face{width:54px;height:54px}
+ .band .mini small{max-width:145px}
+ .band .mini b{font-size:18px}
+}
+@media(max-width:710px){
+ .band{padding-block:18px 22px;align-items:flex-start;gap:20px}
+ .band .mini{padding-left:0;border:0;gap:10px}
+ .band .mini .face{width:44px;height:44px;border-width:2px}
+ .band .mini small{margin-top:1px;max-width:none;font-size:13.5px}
+ .band .mini b{font-size:17px}
+ .band h1{font-size:clamp(32px,8.45vw,44px)}
+ .band .season{font-size:11px;letter-spacing:1.6px;margin-bottom:7px}
+ .band .meta,.band .market-info{gap:7px 12px;font-size:14px;margin-top:12px}
+ .band .meta span+span{padding-left:12px}
+ .band .resource-menu{gap:0 16px;display:flex;flex-wrap:wrap;margin-top:12px}
+ .band .resource-menu a,.band .report-jump{gap:6px;min-height:41px;font-size:14.5px}
+ .band .report-jump{padding-left:0;border:0;color:white}
+ .band .market-info{gap:5px 20px}
+ .band .market-info svg{display:block}
+ .hosts .wrap{padding:30px 0}
+ .hosts h2{font-size:29px;margin-bottom:24px}
+}
+@media(max-width:530px){
+ .band .resource-menu{display:grid;grid-template-columns:auto auto;gap:0 20px}
+ .band .market-info{display:grid;justify-items:start}
+ .band .report-jump{min-height:40px}
+}
+@media(max-width:370px){
+ .band .meta{font-size:13px;gap:8px}
+ .band .meta span+span{padding-left:8px}
+}
+/* Compare class topics at left and available dates at right. */
+.agenda{padding-block:32px 48px}
+.agenda .sectionTitle{padding:0 0 24px;align-items:center;flex-direction:row;gap:16px}
+.agenda .subcopy{font-size:16px}
+.date-line{display:flex;align-items:baseline;flex-wrap:wrap;gap:6px 14px;margin-top:5px}
+.date-line b{font-size:23px;letter-spacing:-.6px}
+#summary{font-weight:570;color:var(--sub);font-size:15px}
+#summary:not(:empty){border-left:1px solid #b8cad4;padding-left:13px}
+.filter{padding:4px;background:var(--mist);border:0}
+.filter button{min-height:42px;padding-inline:16px}
+.filter button[aria-pressed=true]{background:var(--navy)}
+.classes{display:flex;flex-direction:column;gap:0;border-bottom:1px solid var(--line)}
+.classes article{display:grid;grid-template-columns:minmax(0,1fr) clamp(315px,33%,368px);align-items:center;
+ border:0;border-top:1px solid var(--line);border-radius:0;box-shadow:none;gap:8px 5%;padding:26px 0}
+.classes .headline{display:contents}
+.classes .icon{grid-column:1;grid-row:1/3;align-self:start;border-radius:50%;width:56px;height:56px}
+.classes .icon svg{width:33px;height:33px}
+.classes .course-title,.classes .desc{grid-column:1;padding-left:76px}
+.classes .course-title{grid-row:1;font-size:clamp(22px,1.9vw,26px);letter-spacing:-.028em;align-self:end}
+.classes .desc{grid-row:2;align-self:start;line-height:1.5;margin:0;font-size:16.5px;max-width:66ch}
+.series{font-size:11.5px;letter-spacing:1.5px;margin-bottom:5px}
+.classes .links{grid-area:1/2/3/3;margin:0;display:grid;grid-template-columns:1fr 1fr;gap:9px}
+.classes .links a{justify-content:space-between;padding:11px 15px;gap:6px;font-size:15px;min-height:46px;
+ color:var(--blue);background:white;border:1px solid #b3cbd7;border-radius:9px;font-variant-numeric:tabular-nums}
+.classes .links a.soonest{color:white;background:var(--blue);border-color:var(--blue)}
+.classes .links a:hover,.classes .links a:focus-visible{box-shadow:0 4px 12px -6px #0c334f70;background:var(--navy);color:white;border-color:var(--navy)}
+.classes .upcoming .links .soonest time{font-weight:740}
+.classes .links a:only-child,.classes .links:not(:has(a:not([hidden]) ~ a:not([hidden]))) a{grid-column:1/-1}
+.agenda>.end:not([hidden]){margin-top:20px}
+/* Client library */
+.page-resources main{background:white}
+.local-guides{padding-block:36px 38px}
+.local-guides h2,.guides h2,.toolbox h2,.quick h3{font-size:clamp(26px,2.35vw,33px);font-weight:670;letter-spacing:-.035em}
+.subcopy{font-size:16.5px}
+.county-grid,.toolgrid{gap:24px;margin-top:24px}
+.county{border-radius:16px;overflow:hidden;padding:0 24px 18px;box-shadow:0 4px 12px #18375206}
+.county-head{overflow:hidden;isolation:isolate;position:relative;background:#e8f4fc;padding:20px 24px;min-height:110px;margin-inline:-24px}
+.county:nth-child(2) .county-head{background:#e6f5f0}
+.utility-art{position:absolute;z-index:-1;inset:0 0 0 auto;width:67%;mask-image:linear-gradient(90deg,transparent,#000 44%)}
+.utility-art svg,.county-art svg{width:100%;height:auto;max-height:100%;position:absolute;bottom:0;right:0;mask-image:linear-gradient(transparent,#000 25%)}
+.county h3{font:normal clamp(24px,2vw,30px)/1.1 Georgia,serif;letter-spacing:-.035em}
+.file-size{margin-top:7px;color:#355568;font-size:13.5px}
+.directory-actions{display:flex;gap:20px;align-items:center;margin:19px 0 6px}
+.read-directory{margin:0;padding-inline:17px;background:var(--navy);min-height:44px}
+.read-directory:hover{background:var(--link)}
+.get{height:46px;width:46px}
+.directory-actions .get{display:inline-flex;gap:6px;width:auto;align-items:center;text-decoration:none;
+ font-size:15px;font-weight:650;border-radius:0;background:none}
+.directory-actions .get:hover{color:var(--ink);text-decoration:underline}
+.county summary{padding-block:12px;min-height:44px}
+.provider-links{padding-top:10px;gap:6px 20px}
+.provider-links a{min-height:32px}
+.transfer{margin-top:20px}
+.guides{background:#f7f9f9;padding-block:40px 44px}
+.shelves{gap:48px;margin-top:28px}
+.shelf h3{font-size:22px}
+.shelf h3:after{margin-left:10px}
+.shelf .get,.sheet .get{background:#e4eef3}
+.shelf .get:hover,.sheet .get:hover{background:var(--navy);color:white}
+.quick{margin-top:36px}
+.quick h3{font-size:25px;margin-bottom:18px}
+.sheets{column-gap:48px}
+.tool{border-radius:12px;gap:12px;padding:21px;background:white}
+.tool:hover{box-shadow:0 8px 22px -10px #15375221;transform:translateY(-2px)}
+.toolbox{padding-block:40px 48px}
+.market{padding-top:32px}
+.page-altos{background:var(--mist)}
+.snapshot{box-shadow:0 4px 14px #12365308}
+.subscribe summary{background:var(--navy)}
+.subscribe{margin-top:32px}
+.page-altos footer .hosts{background:white}
+@media(max-width:1100px){
+ .classes article{gap:8px 3%}
+ .classes .course-title,.classes .desc{padding-left:68px}
+ .classes .icon{width:50px;height:50px}
+ .classes .links a{padding-inline:12px}
+ .utility-art{width:62%}
+ .shelves,.sheets{column-gap:28px}
+ .county-grid,.toolgrid{gap:18px}
+}
+@media(max-width:900px){
+ .agenda .sectionTitle{align-items:flex-start;flex-direction:column}
+ .agenda .filter{order:0}
+ .agenda,.local-guides,.toolbox,.guides{padding-block:28px 36px}
+ .classes article{grid-template-columns:1fr;padding-block:22px;gap:8px}
+ .classes .links{grid-area:3/1;grid-template-columns:repeat(4,minmax(0,1fr));margin:8px 0 0 68px}
+ .classes .links a:only-child,.classes .links:not(:has(a:not([hidden]) ~ a:not([hidden]))) a{grid-column:auto}
+ .classes .links a{font-size:14.5px;padding:10px}
+ .classes .desc{max-width:none}
+ .county-head{margin-inline:-18px;padding-inline:18px;min-height:96px}
+ .county{padding:0 18px 14px}
+ .county h3{font-size:23px}
+ .file-size{font-size:12.5px}
+ .directory-actions{gap:13px}
+ .read-directory{padding-inline:12px}
+ .directory-actions a,.directory-actions .get{font-size:14px}
+ .provider-links{gap:4px}
+ .shelves{gap:25px}
+ .toolgrid{gap:14px}
+ .market{padding-top:24px}
+}
+@media(max-width:710px){
+ .agenda,.local-guides,.toolbox,.guides{padding-block:24px 30px}
+ .agenda .sectionTitle{padding-bottom:16px;gap:14px}
+ .date-line b{font-size:20px}
+ .filter button{padding-inline:6px;min-height:44px}
+ .classes .icon{width:46px;height:46px;grid-row:1}
+ .classes .icon svg{height:30px;width:30px}
+ .classes .course-title{font-size:21px;padding-left:60px}
+ .series{font-size:11px;letter-spacing:1.2px}
+ .classes .desc{padding-left:0;font-size:16px}
+ .classes .links{margin:6px 0 0;grid-template-columns:repeat(2,minmax(0,1fr))}
+ .classes .links a{font-size:15px;padding-inline:14px}
+ .classes .links a:only-child,.classes .links:not(:has(a:not([hidden]) ~ a:not([hidden]))) a{grid-column:1/-1}
+ .local-guides h2,.guides h2,.toolbox h2,.quick h3{font-size:24px}
+ .local-guides .subcopy,.guides .subcopy{font-size:16px}
+ .county-grid,.toolgrid{margin-top:18px}
+ .directory-actions{gap:18px;margin-top:16px}
+ .directory-actions .read-directory{width:fit-content;padding-inline:15px}
+ .provider-links{gap:3px 16px}
+ .provider-links a{min-height:38px}
+ .shelf h3,.quick h3{font-size:21px}
+ .tool{padding:17px;gap:5px 12px}
+ .market{padding-top:20px}
+ .subscribe{margin:20px auto 30px}
+}
+@media(max-width:400px){
+ .filter button{font-size:13.5px;padding-inline:4px}
+ .date-line{gap:6px 10px}
+ .date-line b{font-size:19px}
+ #summary{font-size:14px}
+ .classes .links a{font-size:14px;padding-inline:10px}
+ .classes .course-title{font-size:20px}
+ .directory-actions{gap:12px}
+ .directory-actions .read-directory{padding-inline:10px}
+ .county{padding-inline:14px}
+ .county-head{margin-inline:-14px;padding-inline:14px}
+ .utility-art{width:57%}
+ #summary:not(:empty){padding-left:9px}
+ .county h3{font-size:22px}
+ .directory-actions .get,.directory-actions .read-directory{font-size:13.5px;gap:4px}
+ .get{width:44px;height:44px}
+}
+@media(max-width:350px){
+ #summary:not(:empty){padding-left:0;border-left:0;width:100%}
+ .directory-actions{gap:8px}
+ .directory-actions a svg{width:15px}
+ .county h3{font-size:21px}
+ .file-size{font-size:12px}
+ .classes .links a{padding-inline:7px;font-size:13.5px}
+}
+@media(min-width:1400px){
+ .county-art svg{width:auto;height:100%}
+}
+}
+@media print{
+ .utility-art,.report-jump,.date-line{display:none}
+ .market-info span{display:flex;gap:8px}
+}
 </style></head>
 <body id="top" class="page-index"><script>
 const target = new Map([['#classes','classes.html'],['#resources','resources.html'],['#tools','resources.html#tools'],['#altos','altos.html']]);
@@ -430,7 +784,7 @@ window.addEventListener('hashchange',followOldLink);
 </div></div></header>
 <main id="main">
 <section class="intro" id="meet" aria-labelledby="who">
-<div class="street"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 280" fill="none" aria-hidden="true" preserveAspectRatio="xMaxYMax meet">
+<div class="street" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 280" fill="none" aria-hidden="true" preserveAspectRatio="xMaxYMax meet">
 <defs>
   <linearGradient id="haze"><stop stop-color="#e8f4fa" stop-opacity="0"/><stop offset=".3" stop-color="#e8f4fa"/></linearGradient>
   <mask id="fade"><rect width="820" height="280" fill="url(#haze)"/></mask>
@@ -576,17 +930,133 @@ window.addEventListener('hashchange',followOldLink);
 </div></div></section>
 <div class="doors wrap">
 <a class="door" href="classes.html">
-<span class="tile-art" aria-hidden="true"><svg class="" aria-hidden="true" viewBox="0 0 24 24" width="36" height="36" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 3v4m10-4v4M3 10h18m-13 5 3 3 5-5"/></svg></span>
-<div><h2>Upcoming classes</h2><p>Join Spencer Gregg and Shelly Gantenbein on Zoom for classes on farming, net sheets and preliminary reports.</p>
+<span class="tile-art" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 140 92" fill="none" aria-hidden="true">
+  <ellipse cx="69" cy="81.5" rx="61" ry="5.5" fill="#264c6b" opacity=".12"/>
+  <g stroke="#224662" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.3">
+    <g transform="translate(0 2.5) rotate(-5 59 46)">
+      <path d="M70 16h25a5 5 0 0 1 5 4l12 55H78Z" fill="#558db8"/>
+      <path d="m95 47 3-27 12 54H92Z" fill="#214b70" stroke="none"/>
+      <path d="M12 73h100l-3 5H16q-4 0-4-5Z" fill="#76accd"/>
+      <g transform="translate(8 0) skewX(-7)">
+        <rect x="12" y="14" width="82" height="62" rx="5" fill="#aecfe4"/>
+        <rect x="12" y="12" width="82" height="60" rx="5" fill="#fffbed"/>
+        <path d="M12 30V17a5 5 0 0 1 5-5h72a5 5 0 0 1 5 5v13Z" fill="#70afe0"/>
+        <path d="M15 27v-9q0-3 3-3h70" stroke="#b1dff5" stroke-width="2"/>
+        <path d="M13 27h80v2H13Z" fill="#518fc9" stroke="none"/>
+        <g fill="#254d70" stroke="none">
+          <circle cx="27" cy="21" r="4.4"/><circle cx="53" cy="21" r="4.4"/><circle cx="79" cy="21" r="4.4"/>
+        </g>
+        <path d="M27 21V10c0-7 9-7 9 0v1m17 10V10c0-7 9-7 9 0v1m17 10V10c0-7 9-7 9 0v1" stroke-width="5.2"/>
+        <path d="M27 20V10c0-5 6-6 8-2m18 12V10c0-5 6-6 8-2m18 12V10c0-5 6-6 8-2" stroke="#fdf3cd" stroke-width="1.8"/>
+        <g stroke-width="4.6" stroke="#86b8d2">
+          <path d="M38 40h4m10 0h4m10 0h4m10 0h4M24 51h4m10 0h4m24 0h4m10 0h4M24 62h4m10 0h4m10 0h4m10 0h4"/>
+          <path d="M24 40h4" stroke="#d7e5e4"/>
+        </g>
+        <circle cx="54" cy="51" r="8.5" fill="#ffcf70" stroke-width="1.8"/>
+        <path d="m50 51 3 3 5-6"/>
+      </g>
+    </g>
+    <g transform="translate(83 78) rotate(36)">
+      <path d="M-6-15v-56q0-4 4-4h4q4 0 4 4v56L0 0Z" fill="#ffe2ad"/>
+      <path d="M-6-15v-45H6v45l-4-3-4 3-2-3Z" fill="#f9bc55" stroke="none"/>
+      <path d="M1-16v-44h4v44l-3-2Z" fill="#e78c46" stroke="none"/>
+      <path d="M-3-20v-39" stroke="#ffdf8e" stroke-width="2.5"/>
+      <path d="m-6-15 3-3 3 3 3-3 3 3" stroke-width="1.6"/>
+      <path d="M-6-65v-6q0-4 4-4h4q4 0 4 4v6Z" fill="#f19b81"/>
+      <rect x="-6.5" y="-66" width="13" height="6.5" fill="#b1dacf" stroke-width="2"/>
+      <path d="M-6-15v-44M6-15v-44M-2-5h4L0 0Z" fill="#224662"/>
+    </g>
+    <path d="m10 27-5-2m7-5-3-5m97-2 3-5m2 11 6-2" stroke="#5d9cc3" stroke-width="2.6"/>
+  </g>
+</svg>
+</span>
+<div><h2>Upcoming classes</h2><p>Join Spencer and Shelly on Zoom for classes on farming, net sheets and preliminary reports.</p>
 <span class="door-link">View class dates <svg class="" aria-hidden="true" viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h18m-7-7 7 7-7 7"/></svg></span></div></a>
 <a class="door" href="resources.html">
-<span class="tile-art" aria-hidden="true"><svg class="" aria-hidden="true" viewBox="0 0 24 24" width="36" height="36" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 6c-3-3-7-3-10-2v15c3-1 7-1 10 2 3-3 7-3 10-2V4c-3-1-7-1-10 2v15"/></svg></span>
-<div><h2>Client resources</h2><p>Find local utility directories, buyer and seller guides, moving checklists and closing calculators.</p>
+<span class="tile-art" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 140 92" fill="none" aria-hidden="true">
+  <ellipse cx="69" cy="81.5" rx="61" ry="5.5" fill="#234d5b" opacity=".12"/>
+  <g stroke="#224662" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.3">
+    <g transform="rotate(-4 59 48)">
+      <path d="M15 72 10 22q-.5-6 5-6h24q3 0 5 3l4 6h51q5 0 5 5l4 43H20q-5 0-5-1Z" fill="#459985"/>
+      <path d="M15 29v-7q0-2 2-2h20" stroke="#8fd1af" stroke-width="2.5"/>
+      <path d="M23 65V29q0-4 4-4h64v39Z" fill="#dfead7"/>
+      <g transform="rotate(7 65 31)">
+        <path d="M34 59V11q0-4 4-4h46l13 13v40Z" fill="#fffae9"/>
+        <path d="M84 7v10q0 3 3 3h10Z" fill="#b1d6c6" stroke-width="1.9"/>
+        <g stroke-width="2" transform="translate(4 1.7) scale(.93 .88)">
+          <path d="M46 28v14h25V28L58 18Z" fill="#f7c577"/>
+          <path d="M64 22v-5h5v10" fill="#519789"/>
+          <path d="m41 29 17-15 17 15-3 3-14-12-14 12Z" fill="#569e90"/>
+          <path d="M54.5 42v-9h7v9" fill="#fff8db"/>
+          <path d="M43 42h31"/>
+        </g>
+        <path d="M80 28h9m-9 6h9m-9 6h6" stroke="#86afa5" stroke-width="2.6"/>
+      </g>
+      <path d="m17 73 5-25q1-5 6-5h29q4 0 6-3l3-3q2-2 5-2h37q6 0 5 6l-8 32q-1 5-7 5H22q-6 0-5-5Z" fill="#79c2a5"/>
+      <path d="M20 73q0 2 4 2h73q4 0 5-4l7-30-13 16Q81 73 20 73Z" fill="#53a08e" stroke="none"/>
+      <path d="m24 57 2-7q.5-3 4-3h27q5 0 8-3l3-3q2-2 5-2h33" stroke="#b9e3c2" stroke-width="2.6"/>
+      <path d="M32 54h22l-1.8 8H30Z" fill="#fff7d9" stroke-width="1.9"/>
+    </g>
+    <g transform="translate(115 44) rotate(47)">
+      <path d="M-5 13a16 16 0 1 1 10 0v15h8v8H6v5h5v8H-5Z" fill="#f2b250"/>
+      <path d="M-4 12a14.5 14.5 0 0 1-8-21 14.5 14.5 0 0 1 23-3A16 16 0 0 1-1 13v34h-3Z" fill="#ffdb80" stroke="none"/>
+      <circle cy="-3" r="6" fill="#fff9e7"/>
+      <path d="M-11-5q2-7 10-8" stroke="#fff5bf" stroke-width="2.6"/>
+      <path d="M0 18v24" stroke="#bf7738" stroke-width="1.9"/>
+      <path d="M-6 14H6" stroke-width="3"/>
+    </g>
+    <path d="m112 21 2-6m4 10 5-4M7 50l-4-2m5-6-3-4" stroke="#5ca48c" stroke-width="2.6"/>
+  </g>
+</svg>
+</span>
+<div><h2>Client resources</h2><p>Find local utility contacts, buyer and seller guides, moving checklists and closing calculators.</p>
 <span class="door-link">Browse resources <svg class="" aria-hidden="true" viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h18m-7-7 7 7-7 7"/></svg></span></div></a>
 <a class="door" href="altos.html">
-<span class="tile-art" aria-hidden="true"><svg class="" aria-hidden="true" viewBox="0 0 24 24" width="36" height="36" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18M6 15l5-6 4 3 6-8m-6 0h6v6"/></svg></span>
-<div><h2>Altos Reports</h2><p>Compare Sacramento and Placer County market snapshots or get reports for your city or ZIP code by email.</p>
-<span class="door-link">Get market reports <svg class="" aria-hidden="true" viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h18m-7-7 7 7-7 7"/></svg></span></div></a>
+<span class="tile-art" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 140 92" fill="none" aria-hidden="true">
+  <ellipse cx="69" cy="81.5" rx="61" ry="5.5" fill="#584729" opacity=".12"/>
+  <g stroke="#224662" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.3">
+    <g transform="rotate(-5 57 44)">
+      <rect x="15" y="14" width="84" height="63" rx="5" fill="#e99c51"/>
+      <rect x="11" y="10" width="84" height="63" rx="5" fill="#fff9e9"/>
+      <path d="M12.5 22v-7q0-3.5 4-3.5h74q3 0 3 3.5v7Z" fill="#ffcd7d"/>
+      <path d="M12 22h82" stroke-width="2"/>
+      <path d="M19 16.5h.2m5 0h.2m5 0h.2" stroke-width="2.9"/>
+      <path d="M23 34h61M23 45h61M23 56h61" stroke="#f0e2c4" stroke-width="1.5"/>
+      <g stroke-width="1.9">
+        <path d="M24 64V53h9v11" fill="#fed894"/>
+        <path d="M39 64V43h9v21" fill="#ffc26b"/>
+        <path d="M54 64V47h9v17" fill="#efa155"/>
+        <path d="M69 64V34h9v30" fill="#e78f49"/>
+        <path d="M20 64h65" stroke-width="2.5"/>
+      </g>
+      <path d="m23 46 20-11 15 4 16-12m-8 0h8l-2 7" stroke-width="3"/>
+      <path d="M26 54v7m15-15v15m15-12v12" stroke="#ffebac" stroke-width="1.6"/>
+    </g>
+    <g transform="translate(97 46)">
+      <g transform="rotate(-45)">
+        <rect x="-4" y="19" width="8" height="15" fill="#52819a"/>
+        <rect x="-6" y="30" width="12" height="20" rx="4" fill="#2d5977"/>
+        <path d="M-2.5 38v8" stroke="#6e9bb4" stroke-width="2.5"/>
+        <rect x="-6.5" y="29" width="13" height="7" rx="2" fill="#f5b260"/>
+      </g>
+      <circle r="24" fill="#f7b75f"/>
+      <circle r="19" fill="#e0f3eb" stroke-width="2"/>
+      <g transform="rotate(-5)">
+        <path d="M-17 6V-6h8v21A18 18 0 0 1-17 6Z" fill="#ffc979" stroke-width="1.9"/>
+        <path d="M-3 17.5V-2h9v19A17 17 0 0 1-3 17.5Z" fill="#eea259" stroke-width="1.9"/>
+        <path d="M11 14V-12h2a18 18 0 0 1-2 26Z" fill="#db884b" stroke-width="1.9"/>
+        <path d="m-13-11 13 4 11-8" stroke-width="3"/>
+      </g>
+      <path d="M-20-6q4-13 18-15" stroke="#ffdd90" stroke-width="2.4"/>
+      <path d="M-15-3q2-9 11-12m3 1h1" stroke="#fffdf1" stroke-width="3"/>
+      <circle r="19" stroke-width="2"/>
+    </g>
+    <path d="m107 17 2-6m5 10 5-4m1 11 6-1M5 48l-3-2m4-6-3-4" stroke="#de9f55" stroke-width="2.6"/>
+  </g>
+</svg>
+</span>
+<div><h2>Altos market reports</h2><p>Compare live charts for Sacramento and Placer counties or get weekly updates for your ZIP code.</p>
+<span class="door-link">View live charts <svg class="" aria-hidden="true" viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h18m-7-7 7 7-7 7"/></svg></span></div></a>
 </div></main><footer>
   <section class="hosts" aria-labelledby="hosts-heading"><div class="wrap">
     <h2 id="hosts-heading">Meet your hosts</h2>
